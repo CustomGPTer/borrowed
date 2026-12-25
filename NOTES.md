@@ -1,7 +1,7 @@
-## Borrowed 1.0.0
+Borrowed 1.0.1
 
-The first release on torusapps.com.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Borrowed follows your phone's language, or pick one in Settings > Language.
 
-Borrowed is a private lending diary. Note who borrowed what, from tools and books to money, with a photo, a due date and a reminder. Record returns a few at a time or repayments as they come in, see what each person still has, and keep finished entries in Completed. An optional app lock and encrypted backups keep the diary yours. No internet permission, no adverts, no account and no tracking.
-
-Download Borrowed.apk below, or from https://torusapps.com/borrowed/
+Nothing else has changed. Install over your current Borrowed to keep everything.
