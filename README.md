@@ -18,6 +18,7 @@ Borrowed is a private lending diary. Note who borrowed what, from tools and book
 - **Part returns and repayments:** Record each return or repayment as it comes, and see what's still outstanding.
 - **Photos and condition:** Add a photo and note its condition when it goes out.
 - **People and categories:** See what each person has, and rename or reorder your categories.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings, Language.
 
 ### Reminders
 
